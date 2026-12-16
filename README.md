@@ -4,10 +4,10 @@ Real-time AWS CDC pipeline that captures INSERT, MODIFY, and REMOVE operations f
 
 ## Architecture
 
-![Gadget Sales Real-Time Data Projection and CDC Pipeline on AWS](architecture.png)
+![Gadget Sales Real-Time Data Projection and CDC Pipeline on AWS](architecture.jpg)
 
 The architecture diagram is available in
-[`architecture.png`](architecture.png).
+[`architecture.png`](architecture.jpg).
 
 ```text
 DynamoDB
